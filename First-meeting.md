@@ -15,17 +15,37 @@
 	- the scope of the project
 		+ Features
 			- Front end
+				+ Menu
+					- Job Posting
+						- deatil job post
+					- Job Tracking
+						- Extend Job Tracking cards
 				+ Dash board
-					- Cards (for each)
+					- Job Posting ( based on personal preference)
+						+ Simple job description
+						+ Link to the job post
+					- Job Tracking (card form)
+						+ Options to organize jobs
+							- Location
+							- companies
+							- positions
+							- levels
+							- salary
+							- ...
 						+ Job posting
 						+ Application status
 						+ My job application for the job posting
-					- Calender
+						+ Extending features as Trello
+					- Calender (linked the job posting and tracking key deadline)
 						+ schedule
 							- interview
 							- deadline
 							- follow up method
 							- follow up date
+
+-----------------------------------------------------------------------------------------------------------------------
+
+
 			- Middleware
 				+ notification
 		+ Architecture (RestFul)
@@ -34,6 +54,7 @@
 			- Back end application
 				- Personalization 
 		+ Timeline
+			- Wire Frame for front end
 
 
 1. Co-work method
