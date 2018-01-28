@@ -12,8 +12,6 @@
 				+ want to see what & when are next (from the response)
 				+ want to manage my application (usually resume and cover letter are different for each company)
 			- Use it as the communication tool to connect to company such as E-mail
-----------------------------------------------------------------------------------------------------------------
-
 	- the scope of the project
 		+ Timeline
 
