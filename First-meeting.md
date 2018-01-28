@@ -13,6 +13,26 @@
 				+ want to manage my application (usually resume and cover letter are different for each company)
 			- Use it as the communication tool to connect to company such as E-mail
 	- the scope of the project
+		+ Features
+			- Front end
+				+ Dash board
+					- Cards (for each)
+						+ Job posting
+						+ Application status
+						+ My job application for the job posting
+					- Calender
+						+ schedule
+							- interview
+							- deadline
+							- follow up method
+							- follow up date
+			- Middleware
+				+ notification
+		+ Architecture (RestFul)
+			- Front end web application
+			- Middleware
+			- Back end application
+				- Personalization 
 		+ Timeline
 
 
