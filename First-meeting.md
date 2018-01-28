@@ -1,8 +1,7 @@
 0. Define the project
 	- name
 	- main idea: 
-		+ Give user dream jobs
-		
+		+ Give user dream jobs		
 	- product idea
 		+ Give user the dream job information
 			- Link job portal to our management tool
@@ -14,8 +13,11 @@
 				+ want to manage my application (usually resume and cover letter are different for each company)
 			- Use it as the communication tool to connect to company such as E-mail
 ----------------------------------------------------------------------------------------------------------------
+
 	- the scope of the project
 		+ Timeline
+
+
 1. Co-work method
 	- Sharing document
 	- sharing code
